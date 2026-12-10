@@ -1,0 +1,18 @@
+.venv-tts/
+models/
+__pycache__/
+*.pyc
+# Media & licensed Motion Array assets (large / not redistributable)
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.aep
+*.aepx
+*.zip
+*.7z
+*.mogrt
+*.crdownload
+_ma_urls.json
+# Third-party content (not ours)
+Copy of Vazergi*
